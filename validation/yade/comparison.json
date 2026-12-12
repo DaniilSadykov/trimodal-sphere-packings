@@ -1,0 +1,10 @@
+{
+  "seed": 8507,
+  "cap": 1000,
+  "particles": 278374,
+  "yade_phi1000": 0.47999999999999987,
+  "input_sha256": "8070dae11d63a3ef22b705a9694458020f7c3dc73f6d0703941e1ea6269d72c1",
+  "reference_phi1000": 0.825624999999998,
+  "reproduced_archived_1000_bitwise": true,
+  "difference_pp": -34.562499999999815
+}

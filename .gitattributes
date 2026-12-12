@@ -1,0 +1,7 @@
+*.sh text eol=lf
+*.py text eol=lf
+*.cpp -text
+*.csv -text
+*.npz binary
+*.png binary
+*.zip binary
